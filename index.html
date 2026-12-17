@@ -668,7 +668,7 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
             <li><span class="sym veg"></span>Land Cover Classification</li>
             <li><span class="sym veg"></span>Accuracy Assessment</li>
             <li><span class="sym veg"></span>Overlay</li>
-            <li><span class="sym veg"></span>KDE / Hot Spot Analysis</li>
+            <li><span class="sym veg"></span>Kernel Density</li>
           </ul>
         </div>
         <div>
@@ -745,15 +745,15 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
             <h3>Texas Coast Hurricane Risk &amp; Emergency Access</h3>
             <p>Which of the 16 Texas coastal counties face the highest combined physical and social hurricane risk, and where does emergency infrastructure fall short?</p>
             <ul class="points">
-              <li>Combined NOAA hurricane tracks, the FEMA National Risk Index, HIFLD hospitals, fire/EMS and police, 2020 Census population, evacuation routes and a mosaicked USGS DEM in one file geodatabase</li>
-              <li>Wrote an ArcPy script to batch-ingest, reproject and clip NOAA storm tracks and HIFLD infrastructure layers across the coastal counties</li>
-              <li>Applied kernel density and hot spot analysis to historical hurricane tracks to map concentrated exposure</li>
+              <li>Combined NOAA hurricane tracks, the FEMA National Risk Index, USGS hospitals, fire stations and police, 2020 Census population, evacuation routes and a mosaicked USGS DEM in one file geodatabase</li>
+              <li>Extracted the 16 coastal counties with SQL queries (Select By Attributes) and exported them as the study-area layers</li>
+              <li>Compared historical hurricane tracks with evacuation routes and emergency facilities by overlaying the layers</li>
               <li>Galveston and Harris counties carry the highest composite risk, where dense population meets storm-surge zones</li>
               <li>Rural high-risk areas lack nearby shelters and hospitals; Galveston and Houston rely heavily on I-45 to evacuate</li>
             </ul>
             <p class="role"><b>Team</b>Jacob F. (team lead), Garret B., Erick H., Matthieu L. and me. Teammates found the data and designed the geodatabase.</p>
-            <p class="role"><b>My role</b>Study-area extraction, data cleaning, the hazard analysis and maps, and the ArcGIS Instant Apps web app.</p>
-            <div class="chips"><span class="chip">ArcGIS Pro</span><span class="chip">ArcGIS Online</span><span class="chip">NOAA</span><span class="chip">FEMA NRI</span><span class="chip">HIFLD</span></div>
+            <p class="role"><b>My role</b>Study-area extraction with SQL, data cleaning, symbology for the risk and storm-track maps, and the ArcGIS Instant Apps web app.</p>
+            <div class="chips"><span class="chip">ArcGIS Pro</span><span class="chip">ArcGIS Online</span><span class="chip">NOAA</span><span class="chip">FEMA NRI</span><span class="chip">SQL</span></div>
           </div>
         </article>
           </div>
@@ -795,7 +795,7 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
         <details class="pitem" id="chicago">
           <summary>
             <img src="assets/chicago_map-960.webp" srcset="assets/chicago_map-480.webp 480w, assets/chicago_map-960.webp 960w, assets/chicago_map-1600.webp 1600w" sizes="(max-width: 680px) 96px, 168px" alt="" loading="lazy">
-            <span class="pi-text"><span class="chips"><span class="chip course">GEOG 312 · Spring 2026</span></span><strong>Do School Calendars Shift Minor Crime in Chicago?</strong><span class="pi-intro">My own research question: does opportunity-driven crime near schools change between term time, winter break and summer break, compared with the rest of the city?</span></span>
+            <span class="pi-text"><span class="chips"><span class="chip course">GEOG 312 · Spring 2026</span><span class="chip team">Team of 4</span></span><strong>Do School Calendars Shift Minor Crime in Chicago?</strong><span class="pi-intro">My own research question: does opportunity-driven crime near schools change between term time, winter break and summer break, compared with the rest of the city?</span></span>
             <span class="pi-toggle mono" aria-hidden="true"></span>
           </summary>
           <div class="pitem-body">
@@ -810,11 +810,13 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
               <h3>Do School Calendars Shift Minor Crime in Chicago?</h3>
               <p>My own research question: does opportunity-driven crime near schools change between term time, winter break and summer break, compared with the rest of the city?</p>
               <ul class="points">
-                <li>Merged 0.25-mile buffers around 640 schools (EPSG:3435) and tagged each crime by spatial join</li>
-                <li>Two-way ANOVA on daily counts: period F = 331, zone F = 1580, interaction p = 0.019</li>
-                <li>School-dense zones average 228.5 minor crimes a day in session vs 182.8 elsewhere</li>
+                <li>Merged 0.25-mile buffers around 640 schools (EPSG:3435) and tagged each crime by whether it intersects them</li>
+                <li>Two-way ANOVA on daily counts: period F = 330.9, zone F = 1588.3, interaction p = 0.0215</li>
+                <li>School-dense zones average 228.5 minor crimes a day in session vs 182.7 elsewhere</li>
               </ul>
-              <div class="chips"><span class="chip">R</span><span class="chip">sf</span><span class="chip">ggplot2</span><span class="chip">Chicago Data Portal</span></div>
+              <p class="role"><b>Team</b>Ethan S., Aidan O., Garret B. and me.</p>
+            <p class="role"><b>My role</b>Proposed the research question, wrote the R buffer, crime-tagging and ANOVA code with Garret B., and made the kernel density maps in ArcGIS Pro.</p>
+            <div class="chips"><span class="chip">R</span><span class="chip">sf</span><span class="chip">ggplot2</span><span class="chip">ArcGIS Pro</span><span class="chip">Chicago Data Portal</span></div>
             </div>
           </article>
           </div>
@@ -1210,11 +1212,11 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
         </ul>
       </div>
       <div class="entry">
-        <div class="row"><span><strong>Texas Coast Hurricane Risk Analysis</strong> · <em>ArcGIS Pro, ArcPy, ArcGIS Online</em></span><span class="when">Sept 2025 – Nov 2025</span></div>
+        <div class="row"><span><strong>Texas Coast Hurricane Risk Analysis</strong> · <em>ArcGIS Pro, ArcGIS Online, SQL</em></span><span class="when">Sept 2025 – Nov 2025</span></div>
         <ul>
-          <li>Automated the batch ingestion, reprojection, and clipping of raw NOAA storm tracks and HIFLD infrastructure layers with an ArcPy script, standardizing datasets across Texas coastal counties.</li>
-          <li>Applied kernel density and hot spot analysis to historical hurricane tracks to map exposure along the Texas coast.</li>
-          <li>Overlaid exposure results with infrastructure locations using intersect and spatial join tools to identify high-risk evacuation zones and the critical facilities within them.</li>
+          <li>Extracted the 16 coastal counties from statewide NOAA, FEMA National Risk Index, USGS infrastructure and Census layers with SQL queries in ArcGIS Pro, and cleaned the data for the team's geodatabase.</li>
+          <li>Designed the symbology for the risk, hurricane track, infrastructure and population layers.</li>
+          <li>Compared hurricane tracks with evacuation routes and emergency facilities through overlay analysis, identifying rural high-risk counties with few nearby hospitals and shelters.</li>
           <li>Built an interactive ArcGIS Instant Apps web app with configured pop-ups so users can explore where hurricane tracks and evacuation routes meet high-risk areas across 16 coastal counties.</li>
         </ul>
       </div>
@@ -1223,7 +1225,7 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
       <dl class="skills">
         <dt>GIS &amp; Remote Sensing</dt><dd>ArcGIS Pro, ArcGIS Online, Google Earth Engine</dd>
         <dt>Programming &amp; Data</dt><dd>Python (ArcPy, pandas, pytest), SQL</dd>
-        <dt>Spatial Methods</dt><dd>Land Cover Classification, Accuracy Assessment, Overlay, KDE / Hot Spot Analysis</dd>
+        <dt>Spatial Methods</dt><dd>Land Cover Classification, Accuracy Assessment, Overlay, Kernel Density</dd>
         <dt>Languages</dt><dd>Mandarin and Cantonese (native), English (professional working proficiency)</dd>
       </dl>
     </div>
