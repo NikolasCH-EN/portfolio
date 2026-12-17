@@ -794,16 +794,16 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
         </details>
         <details class="pitem" id="chicago">
           <summary>
-            <img src="assets/chicago_map-960.webp" srcset="assets/chicago_map-480.webp 480w, assets/chicago_map-960.webp 960w, assets/chicago_map-1600.webp 1600w" sizes="(max-width: 680px) 96px, 168px" alt="" loading="lazy">
+            <img src="assets/chicago_kde-960.webp" srcset="assets/chicago_kde-480.webp 480w, assets/chicago_kde-960.webp 960w, assets/chicago_kde-1600.webp 1600w" sizes="(max-width: 680px) 96px, 168px" alt="" loading="lazy">
             <span class="pi-text"><span class="chips"><span class="chip course">GEOG 312 · Spring 2026</span><span class="chip team">Team of 4</span></span><strong>Do School Calendars Shift Minor Crime in Chicago?</strong><span class="pi-intro">My own research question: does opportunity-driven crime near schools change between term time, winter break and summer break, compared with the rest of the city?</span></span>
             <span class="pi-toggle mono" aria-hidden="true"></span>
           </summary>
           <div class="pitem-body">
             <article class="sheet">
             <figure>
-              <button class="zoom" type="button" data-full="assets/chicago_map-full.webp" data-title="Minor crime and school-dense zones, Chicago"><img src="assets/chicago_map-960.webp" srcset="assets/chicago_map-480.webp 480w, assets/chicago_map-960.webp 960w, assets/chicago_map-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 720px" alt="Hexbin map of minor crime in Chicago with 0.25-mile school buffer zones outlined" width="1600" height="1600"></button>
-              <button class="zoom strip" type="button" data-full="assets/chicago_daily-full.webp" data-title="Average daily minor crimes by school calendar period"><img src="assets/chicago_daily-960.webp" srcset="assets/chicago_daily-480.webp 480w, assets/chicago_daily-960.webp 960w, assets/chicago_daily-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 720px" alt="Bar chart of average daily minor crimes by period and zone" width="1600" height="1000"></button>
-              <figcaption class="mono">Fig. 3 · 472,343 minor crimes, Jan 2023–Feb 2026 · bar chart re-rendered from my R outputs; hex map made in 2026 from the same processed data</figcaption>
+              <button class="zoom" type="button" data-full="assets/chicago_kde-full.webp" data-title="Kernel density of minor crime across Chicago"><img src="assets/chicago_kde-960.webp" srcset="assets/chicago_kde-480.webp 480w, assets/chicago_kde-960.webp 960w, assets/chicago_kde-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 720px" alt="Kernel density map of minor crime across Chicago, densest in the Loop and along the lakefront" width="2048" height="1583"></button>
+              <button class="zoom strip" type="button" data-full="assets/chicago_bars-full.webp" data-title="Average daily minor crimes by school calendar period"><img src="assets/chicago_bars-960.webp" srcset="assets/chicago_bars-480.webp 480w, assets/chicago_bars-960.webp 960w, assets/chicago_bars-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 720px" alt="Bar chart of average daily minor crimes in school-dense and non-school zones for term time, winter break and summer break" width="1512" height="1210"></button>
+              <figcaption class="mono">Fig. 3 · From our GEOG 312 report: kernel density of 472,343 minor crimes, Jan 2023–Feb 2026, made in ArcGIS Pro (top) · average daily crimes by zone and period, R / ggplot2 (bottom)</figcaption>
             </figure>
             <div class="body">
               <div class="chips"><span class="chip course">GEOG 312 · Spring 2026</span></div>
