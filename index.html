@@ -595,7 +595,7 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
             </div>
           </article>
       <div class="jump">
-        <a href="#project-sheets"><strong>Project sheets</strong><span>Hurricane risk, crime and school calendars, GeoAI, green space and more</span></a>
+        <a href="#project-sheets"><strong>Project sheets</strong><span>Hurricane risk, crime and school calendars, GeoAI, a 3D city map and more</span></a>
         <a href="#remote-sensing"><strong>Remote sensing lab book</strong><span>Nine plates from optical, thermal, radar, lidar and drone data</span></a>
         <a href="#gallery"><strong>Map gallery</strong><span>Finished cartographic layouts from GEOG 232 and 390</span></a>
       </div>
@@ -711,7 +711,7 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
   <div class="wrap">
     <span class="crumbs mono">Projects</span>
     <h1 class="page-title">Projects</h1>
-    <p class="lede">Course projects, a remote sensing lab book and finished map layouts from my GIS work at Texas A&amp;M since 2024. Select a point on the map to jump to that work.</p>
+    <p class="lede">Course projects, a personal web map, a remote sensing lab book and finished map layouts from my GIS work since 2024. Select a point on the map to jump to that work.</p>
   </div>
 </header>
 
@@ -720,13 +720,13 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
     <div class="wrap">
       <div class="sec-head"><h2>Where the work is</h2><span class="mono">Approximate study areas</span></div>
       <div id="workmap" class="webmap" role="region" aria-label="Interactive map of project study areas"><img class="map-fallback" src="assets/workmap_static-960.webp" srcset="assets/workmap_static-960.webp 960w, assets/workmap_static-1600.webp 1600w" sizes="(max-width: 1180px) 92vw, 1100px" alt="Static world map of approximate study areas: projects in Texas and Chicago, remote sensing labs across the United States, Panama, the Aral Sea, Lake Poyang and Antarctica, and map layouts in the western United States and Austin" loading="lazy"></div>
-      <div class="map-legend"><span><i style="background:var(--water)"></i>Project</span><span><i style="background:var(--contour)"></i>Remote sensing lab</span><span><i style="background:var(--veg)"></i>Map layout</span><span>Nationwide projects and labs without a fixed site are not pinned.</span></div>
+      <div class="map-legend"><span><i style="background:var(--water)"></i>Project</span><span><i style="background:var(--contour)"></i>Remote sensing lab</span><span><i style="background:var(--veg)"></i>Map layout</span><span>Nationwide and multi-city projects, and labs without a fixed site, are not pinned.</span></div>
     </div>
   </section>
 
   <section id="project-sheets">
     <div class="wrap">
-      <div class="sec-head"><h2>Project sheets</h2><span class="mono">6 projects · select one to expand</span></div>
+      <div class="sec-head"><h2>Project sheets</h2><span class="mono">7 projects · select one to expand</span></div>
       <div class="plist">
         <details class="pitem" id="hurricane">
           <summary>
@@ -901,6 +901,41 @@ h2.sub, h3.sub, h4.sub { font-family: var(--font-mono); font-size: .72rem; font-
             </ul>
             <p class="role"><b>My role</b>One of a team of six: I mapped the green spaces in the field with GNSS receivers and ArcGIS Field Maps and built the ArcGIS Online field map.</p>
             <div class="chips"><span class="chip">ArcGIS Field Maps</span><span class="chip">ArcGIS Online</span><span class="chip">GNSS</span><span class="chip">Field survey</span></div>
+          </div>
+        </article>
+          </div>
+        </details>
+        <details class="pitem" id="city-scrolls">
+          <summary>
+            <img src="assets/cs_sydney-960.webp" srcset="assets/cs_sydney-480.webp 480w, assets/cs_sydney-960.webp 960w" sizes="(max-width: 680px) 96px, 168px" alt="" loading="lazy">
+            <span class="pi-text"><span class="chips"><span class="chip course">Personal project · Ongoing</span></span><strong>City Scrolls</strong><span class="pi-intro">An interactive web map that paints real cities as three-dimensional Chinese landscapes, using open map, elevation and weather data.</span></span>
+            <span class="pi-toggle mono" aria-hidden="true"></span>
+          </summary>
+          <div class="pitem-body">
+            <article class="sheet featured">
+          <figure>
+            <button class="zoom" type="button" data-full="assets/cs_sydney-full.webp" data-title="City Scrolls: Sydney Harbour, blue-green style"><img src="assets/cs_sydney-960.webp" srcset="assets/cs_sydney-480.webp 480w, assets/cs_sydney-960.webp 960w, assets/cs_sydney-full.webp 1200w" sizes="(max-width: 900px) 92vw, 720px" alt="Sydney Harbour in three dimensions, drawn like a blue-green Chinese landscape painting with ink outlines, the Opera House and the Harbour Bridge" width="1200" height="675" loading="lazy"></button>
+            <button class="zoom strip" type="button" data-full="assets/cs_land-full.webp" data-title="City Scrolls: Hong Kong with and without its buildings"><img src="assets/cs_land-960.webp" srcset="assets/cs_land-480.webp 480w, assets/cs_land-960.webp 960w, assets/cs_land-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 720px" alt="Two views of Hong Kong side by side: with its buildings, and with only the hills and harbour" width="2000" height="450" loading="lazy"></button>
+            <figcaption class="mono">Fig. 7 · Sydney Harbour (top) · Hong Kong with and without its buildings (bottom) · Map data © OpenStreetMap contributors</figcaption>
+          </figure>
+          <div class="body">
+            <div class="chips"><span class="chip course">Personal project · Ongoing</span></div>
+            <h3>City Scrolls</h3>
+            <p>An interactive web map that paints real cities as three-dimensional Chinese landscapes, using open map, elevation and weather data.</p>
+            <dl class="stats">
+              <div><dt>Featured cities</dt><dd>18</dd></div>
+              <div><dt>Painting styles</dt><dd>5</dd></div>
+              <div><dt>Hill exaggeration</dt><dd>1.35×</dd></div>
+            </dl>
+            <ul class="points">
+              <li>Buildings, streets and water come from OpenStreetMap, and the hills come from elevation tiles</li>
+              <li>Where a building has no height in the map data, the height is estimated from typical floor counts for that city, and the page shows what share is estimated</li>
+              <li>Light and weather follow the city's local time and current conditions</li>
+              <li>Buildings can be hidden to show the land underneath, and a city can be unrolled as one long handscroll</li>
+            </ul>
+            <a class="read-more" href="https://nikolasch-en.github.io/city-scrolls/" target="_blank" rel="noopener">Open City Scrolls ↗</a>
+            <p class="role"><b>My role</b>Concept and design: the idea of showing cities as Chinese paintings, the painting styles, and the features.</p>
+            <div class="chips"><span class="chip">OpenStreetMap</span><span class="chip">Elevation tiles</span><span class="chip">3D web map</span><span class="chip">Three.js</span></div>
           </div>
         </article>
           </div>
